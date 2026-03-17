@@ -1,0 +1,6 @@
+What is Infrastructure as Code?
+What is observability?
+What is platform engineering?
+Why developers should care about cloud costs
+What is site reliability engineering?
+What actually happens when you deploy code?

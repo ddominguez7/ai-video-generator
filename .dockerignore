@@ -1,0 +1,14 @@
+.git
+.gitignore
+.DS_Store
+.env
+.venv
+venv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+output/
+scripts/__pycache__/
+scripts/*.tmp
+
